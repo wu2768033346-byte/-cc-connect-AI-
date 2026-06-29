@@ -1,0 +1,26 @@
+data_dir = "D:\\AI\\worktrees\\cc-connect-product-task1-new\\test-e2e\\data"
+
+[log]
+level = "info"
+
+[gateway]
+enabled = true
+read_only = false
+listen = "127.0.0.1:0"
+
+[[projects]]
+name = "e2e-test"
+
+[projects.agent]
+type = "claudecode"
+
+[projects.agent.options]
+work_dir = "D:\\AI\\worktrees\\cc-connect-product-task1-new\\test-e2e\\test-project"
+mode = "default"
+
+[[projects.platforms]]
+type = "weixin"
+
+[projects.platforms.options]
+token = "test-token-placeholder"
+base_url = "http://127.0.0.1:19999"
